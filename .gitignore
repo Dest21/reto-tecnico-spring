@@ -1,0 +1,30 @@
+# Ignorar archivos de dependencias y build
+target/
+node_modules/
+dist/
+build/
+
+# Ignorar archivos de configuración local
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignorar archivos de IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar logs
+*.log
+logs/
+
+# Ignorar datos de MySQL
+mysql_data/
